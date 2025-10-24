@@ -1,131 +1,107 @@
-# 🌐 Mapa Conceptual Interactivo
-**Impacto del IoT Edge en la Comunidad Valenciana**  
-Smart Cities e Industria 4.0
+# ⚖️ Licencias y Protección de Propiedad Intelectual
+
+## 🧠 Aviso de Autoría y Protección de la Idea
+
+### Declaración de Propiedad Intelectual
+
+La arquitectura, concepto y desarrollo descritos en este proyecto representan una **idea original** de  
+**Jose Javier Gutiérrez Gil (FaasioFlex)**, registrada públicamente mediante su publicación en este repositorio.
+
+### Protección Legal
+
+**Cualquier uso, reproducción o derivación de esta idea sin autorización expresa** será considerado una infracción de los derechos de autor y propiedad intelectual aplicables.
+
+La estructura conceptual y la metodología descritas en este proyecto están sujetas a **derechos de autor**. Su reproducción, adaptación o uso como base para proyectos académicos o comerciales **requiere autorización previa por escrito del autor**, incluso si se citan fragmentos o ideas derivadas.
 
 ---
 
-## 💡 Interacción
-Haz clic en cualquier concepto para explorarlo.
+## 📄 Licencias Aplicables
+
+### 🔧 Código Fuente
+**Licencia Apache 2.0**
+
+El código fuente de este repositorio está licenciado bajo la **Apache License 2.0**.
+
+Puedes consultar el texto completo en:
+- Archivo [LICENSE](./LICENSE) del repositorio
+- [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+#### Características principales de Apache 2.0:
+- ✅ Uso comercial permitido
+- ✅ Distribución permitida
+- ✅ Modificación permitida
+- ✅ Patent grant incluido
+- ✅ Requiere atribución y notificación de cambios
+
+### 📚 Documentación y Contenido Creativo
+**Licencia Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**
+
+El contenido documental, imágenes, archivos PDF y materiales creativos están bajo licencia **CC BY-NC 4.0**.
+
+Consulta los términos completos en:
+- [https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/)
+
+#### Características de CC BY-NC 4.0:
+- ✅ Compartir y adaptar permitido
+- ✅ Atribución requerida
+- ❌ Uso comercial prohibido sin autorización
+- ✅ Las adaptaciones deben mantener la misma licencia
 
 ---
 
-## 🎯 IoT EDGE - Comunidad Valenciana
-**Transformación Digital: Smart Cities + Industria 4.0**
+## 📋 Términos de Uso Específicos
+
+### ✅ Permisidos
+1. **Estudio y aprendizaje**: Uso educativo y de investigación
+2. **Fork del repositorio**: Para contribuciones siguiendo las guías de la licencia
+3. **Implementaciones no comerciales**: Con atribución adecuada
+4. **Desarrollos académicos**: Previo consentimiento por escrito
+
+### ❌ Restricciones
+1. **Uso comercial**: Sin autorización expresa del autor
+2. **Reimplementación comercial**: De la arquitectura o concepto sin licencia
+3. **Distribución modificada**: Sin cumplir los términos de las licencias
+4. **Atribución incorrecta**: Falta de reconocimiento de autoría
 
 ---
 
-## 📚 Marco Teórico
-- Internet de las Cosas (IoT)
-- Edge Computing
-- Cuarta Revolución Industrial
-- Smart Cities
-- Industria 4.0
+## 🏛️ Registro y Acreditación
 
-**Base Conceptual:**
-- Definiciones y taxonomías
-- Estado del arte internacional
-- Marcos teóricos interdisciplinares
+### Registro de Propiedad Intelectual
+La autoría y prioridad temporal de esta idea quedan acreditadas mediante:
 
----
+1. **Registro en GitHub**: Publicación en este repositorio con timestamp
+2. **Plataforma SafeCreative**: Código de registro específico
+3. **Documentación técnica**: Memoria del Trabajo Fin de Máster
 
-## 📊 Análisis Cuantitativo
-- Métricas de adopción IoT
-- Indicadores digitales CV
-- ROI y eficiencia operativa
-- Benchmarking regional
+### Información de Contacto
+Para solicitudes de autorización, colaboración o licencias comerciales:
 
-**Metodología:**
-- Datos primarios y secundarios
-- Análisis estadístico avanzado
-- Comparativas europeas
+**Jose Javier Gutiérrez Gil**  
+- Email: jogugil@gmail.com  
+- GitHub: [@jogugil](https://github.com/jogugil)  
+- Identificador: FaasioFlex
 
 ---
 
-## 🏙️ Smart Cities
-- Valencia, Alicante, Castellón
-- Gestión urbana inteligente
-- Servicios ciudadanos digitales
-- Sostenibilidad urbana
+## 🛡️ Badges de Licencia
 
-**Casos de Estudio:**
-- Proyectos piloto municipales
-- Métricas de impacto ciudadano
-- Digitalización rural
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 ---
 
-## 🏛️ Políticas Públicas
-- Plan Digital Nacional
-- Estrategia Digital CV
-- Planes municipales
-- Fondos Next Generation EU
+## 📞 Contacto para Licencias Comerciales
 
-**Gobernanza Digital:**
-- Coordinación institucional
-- Regulación y normativas
-- Inversión pública estratégica
+Si estás interesado en:
+- **Licencias comerciales** del sistema
+- **Colaboraciones empresariales**
+- **Implementaciones personalizadas**
+- **Consultoría técnica**
 
----
-
-## 🏭 Industria 4.0
-- Calzado (Vinalopó-Elche)
-- Cerámica (Castellón)
-- Textil y agroalimentario
-- Manufactura inteligente
-
-**Transformación Digital:**
-- Digitalización de procesos
-- Casos de éxito empresariales
-- Cadenas de suministro 4.0
+Por favor, contacta directamente con el autor para discutir los términos específicos.
 
 ---
 
-## ⚡ IoT & Edge Computing
-- Mantenimiento predictivo
-- Supply Chain inteligente
-- Control calidad automatizado
-- Integración 5G
-
-**Aplicaciones Técnicas:**
-- Procesamiento distribuido
-- Latencia ultra-baja
-- Seguridad en el borde
-
----
-
-## 🔄 Sinergias Público-Privadas
-- Colaboración intersectorial
-- Infraestructuras compartidas
-- Proyectos conjuntos
-- Fábricas urbanas inteligentes
-
-**Modelos de Integración:**
-- Public-Private Partnerships
-- Plataformas tecnológicas comunes
-- Ecosistemas de innovación
-
----
-
-## ⚠️ Barreras y Desafíos
-- Limitaciones técnicas
-- Desafíos regulatorios
-- Ciberseguridad avanzada
-- Resistencia organizacional
-
-**Retos Críticos:**
-- Interoperabilidad de sistemas
-- Privacidad y protección de datos
-- Brecha digital y capacitación
-
----
-
-## 💡 Recomendaciones Estratégicas
-- Optimización de políticas
-- Aceleración de adopción
-- Mejora de gobernanza
-- Marcos de colaboración
-
-**Estrategias Específicas:**
-- Medidas sector público
-- Incentivos sector privado
-- Plataformas colaborativas
+**© 2025 Jose Javier Gutiérrez Gil (FaasioFlex)**  
+*Todos los derechos reservados - Protegido por derechos de autor y licencias específicas*
