@@ -325,60 +325,9 @@
         <button class="panel-toggle" id="legend-toggle" aria-label="Mostrar/Ocultar leyenda">🗂️</button>
     </div>
     
-    <!-- Footer académico -->
-    <footer class="academic-footer">
-        <div class="footer-content">
-            <div class="author-info">
-                <h5>👨‍🎓 Autor</h5>
-                <p>José Javier Gutiérrez Gil</p>
-                <p>Universitat de València</p>
-            </div>
-            <div class="project-info">
-                <h5>📚 Proyecto Académico</h5>
-                <p>Máster en [Nombre del Máster]</p>
-                <p>Año 2025</p>
-            </div>
-            <div class="contact-info">
-                <h5>📧 Contacto</h5>
-                <p>jogugil@gmail.com</p>
-                <a href="https://github.com/[tu-usuario]/iot-edge-comunidad-valenciana" target="_blank" rel="noopener">
-                    📂 Ver en GitHub
-                </a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- 🧠 Bloque añadido de licencias y protección de idea -->
-    <div class="license-section" style="margin-top: 2em; border-top: 1px solid #ccc; padding-top: 1em; text-align: center; font-size: 0.95em;">
-        <h4>🧠 Licencia y Protección de la Idea</h4>
-        <p>
-            La arquitectura, concepto y desarrollo descritos en este proyecto representan una idea original de
-            <strong>José Javier Gutiérrez Gil (FaasioFlex)</strong>, registrada públicamente mediante su publicación en este repositorio.
-        </p>
-        <p>
-            Cualquier uso, reproducción o derivación sin autorización expresa será considerado una infracción de los derechos de autor y propiedad intelectual aplicables.
-        </p>
-        <p>
-            El código fuente está licenciado bajo la
-            <a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License 2.0</a>,
-            y los documentos, mapas y gráficos bajo
-            <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">Creative Commons BY-NC 4.0</a>.
-        </p>
-        <p>
-            🕓 Registro de autoría verificado mediante commit fechado en GitHub y plataforma SafeCreative.<br>
-            © 2025 José Javier Gutiérrez Gil (FaasioFlex) — Todos los derechos reservados.
-        </p>
-        <div style="margin-top: 1em;">
-            <a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">
-                <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache 2.0">
-            </a>
-            <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">
-                <img src="https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg" alt="License: CC BY-NC 4.0">
-            </a>
-        </div>
-    </div>
+    
 
     <script src="assets/js/main.js"></script>
 </body>
-</html>
-come to the SAAS_IA wiki!
+ 
+ 
